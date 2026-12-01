@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="DVLD_Project.csproj" />
+  <Project Path="../DVLD_BLL/DVLD_BLL.csproj" Id="9af174c5-522b-4db5-b784-2ed36ed81ede" />
+  <Project Path="../DVLD_DAL/DVLD_DAL.csproj" Id="9b77a385-b0c5-4b52-914f-e5325ae8aa70" />
+  <Project Path="DVLD_Project.csproj" Id="abc2211f-f043-490e-a668-5de4537f9285" />
 </Solution>
